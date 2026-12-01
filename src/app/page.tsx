@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { BalancedPlateDial } from "@/components/BalancedPlateDial";
+import { JournalsSection } from "@/components/JournalsSection";
 import { PowerfulFeaturesGrid } from "@/components/PowerfulFeaturesGrid";
 import { StoreBadges } from "@/components/StoreBadges";
 import { TipsCarousel } from "@/components/TipsCarousel";
@@ -95,18 +96,30 @@ export default function Home() {
 
           <div className="relative mx-auto grid max-w-6xl items-center gap-12 px-4 py-16 sm:px-6 lg:grid-cols-2 lg:gap-16 lg:py-24">
             <div>
-              <p className="mb-4 inline-flex items-center rounded-full bg-brand-green-soft px-4 py-1.5 text-sm font-medium text-brand-green">
-                Now with GLP-1 Support
-              </p>
+              <div className="mb-4 flex flex-wrap items-center gap-2">
+                <p className="inline-flex items-center rounded-full bg-brand-green-soft px-4 py-1.5 text-sm font-medium text-brand-green">
+                  Now with GLP-1 Support
+                </p>
+                <p className="inline-flex items-center rounded-full bg-brand-blue-soft px-4 py-1.5 text-sm font-medium text-brand-blue">
+                  New: 90-Day Journals
+                </p>
+              </div>
               <h1 className="text-4xl font-bold leading-tight tracking-tight text-foreground sm:text-5xl lg:text-[3.25rem] lg:leading-[1.1]">
                 Track portions, not calories
               </h1>
               <p className="mt-5 max-w-lg text-lg leading-relaxed text-muted">
-                Portion Track makes healthy eating simple. Log meal portions with a
-                tap, skip the calorie counting, and get protein-first guidance for
-                GLP-1 journeys — all in one calm, easy-to-use app.
+                Portion Track makes healthy eating simple. Log portions with a tap
+                in the app, or with pen and paper in the 90-day PortionTrack
+                Journals. No calorie counting, and protein-first guidance for
+                GLP-1 journeys.
               </p>
               <StoreBadges className="mt-5" />
+              <a
+                href="#journals"
+                className="mt-4 inline-block text-sm font-semibold text-brand-green hover:underline"
+              >
+                Prefer paper? See the journals →
+              </a>
               <div className="mt-8 flex items-center gap-8 max-w-md">
                 <div>
                   <p className="text-3xl font-semibold">4.8</p>
@@ -119,11 +132,11 @@ export default function Home() {
 
             <div className="flex justify-center lg:justify-end">
               <Image
-                src="/assets/images/app-store/iphone-61/01-glp1-support.png"
-                alt="Portion Track GLP-1 Support on iPhone"
-                width={442}
-                height={958}
-                className="mx-auto h-auto w-full max-h-[35rem] object-contain"
+                src="/assets/images/PortionTrack-hero-app-and-journals.png"
+                alt="Portion Track app and PortionTrack Journals"
+                width={1195}
+                height={1002}
+                className="mx-auto h-auto w-full max-h-[38rem] object-contain"
                 priority
               />
             </div>
@@ -262,6 +275,8 @@ export default function Home() {
             </p>
           </div>
         </section>
+
+        <JournalsSection />
 
         {/* Our Mission teaser */}
         <section
