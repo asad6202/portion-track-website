@@ -1,0 +1,110 @@
+import Image from "next/image";
+
+const ENGLISH_JOURNALS = [
+  {
+    title: "PortionTrack Journal",
+    description:
+      "A 90-day coach-guided journal for balanced eating without counting calories.",
+    cover: "/assets/images/journals/portiontrack-journal-cover.png",
+    amazonUrl: "https://www.amazon.com/dp/B0HS49Y58Y",
+  },
+  {
+    title: "PortionTrack Journal: GLP-1 Edition",
+    description:
+      "A 90-day coach-guided journal for balanced eating on a GLP-1 medication.",
+    cover: "/assets/images/journals/portiontrack-glp1-edition-cover.png",
+    amazonUrl: "https://www.amazon.com/dp/B0HRQL1KX4",
+  },
+] as const;
+
+const SPANISH_COVERS = [
+  {
+    title: "PortionTrack Diario",
+    cover: "/assets/images/journals/portiontrack-diario-es-cover.png",
+    amazonUrl: "https://www.amazon.com/dp/B0HRQX6MWS",
+  },
+  {
+    title: "PortionTrack Diario: Edición GLP-1",
+    cover: "/assets/images/journals/portiontrack-glp1-edicion-es-cover.png",
+    amazonUrl: "https://www.amazon.com/dp/B0HSLBNSJJ",
+  },
+] as const;
+
+export function JournalsSection() {
+  return (
+    <section
+      id="journals"
+      className="border-y border-border bg-gradient-to-b from-brand-green-soft/30 via-background to-background py-16 sm:py-20"
+    >
+      <div className="mx-auto max-w-6xl px-4 sm:px-6">
+        <div className="mx-auto max-w-2xl text-center">
+          <h2 className="text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
+            The PortionTrack Journals
+          </h2>
+          <p className="mt-4 text-lg leading-relaxed text-muted">
+            Prefer pen and paper? Use the journals on their own or with the app.
+          </p>
+        </div>
+
+        <div className="mt-12 grid gap-8 md:grid-cols-2">
+          {ENGLISH_JOURNALS.map((journal) => (
+            <article
+              key={journal.title}
+              className="flex flex-col items-center rounded-2xl border border-border bg-card p-6 text-center shadow-sm sm:p-8"
+            >
+              <Image
+                src={journal.cover}
+                alt={`${journal.title} cover`}
+                width={280}
+                height={420}
+                className="h-auto w-full max-w-[220px] rounded-lg shadow-md"
+              />
+              <h3 className="mt-6 text-xl font-semibold text-foreground">
+                {journal.title}
+              </h3>
+              <p className="mt-3 flex-1 text-sm leading-relaxed text-muted">
+                {journal.description}
+              </p>
+              <a
+                href={journal.amazonUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-6 inline-flex items-center justify-center rounded-full bg-brand-green px-6 py-3 text-sm font-semibold text-white transition-opacity hover:opacity-90"
+              >
+                Get it on Amazon
+              </a>
+            </article>
+          ))}
+        </div>
+
+        <div className="mt-14 border-t border-border pt-10">
+          <p className="text-center text-base font-semibold text-foreground">
+            Also available in Spanish
+          </p>
+          <div className="mt-8 flex flex-wrap items-end justify-center gap-8 sm:gap-12">
+            {SPANISH_COVERS.map((cover) => (
+              <a
+                key={cover.title}
+                href={cover.amazonUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group flex w-[140px] flex-col items-center sm:w-[160px]"
+              >
+                <Image
+                  src={cover.cover}
+                  alt={`${cover.title} cover`}
+                  width={160}
+                  height={240}
+                  className="h-auto w-full rounded-md shadow-md transition-transform group-hover:scale-[1.02]"
+                />
+                <span className="mt-3 text-center text-xs font-medium text-muted group-hover:text-brand-green">
+                  {cover.title}
+                </span>
+              </a>
+            ))}
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}

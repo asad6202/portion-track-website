@@ -15,9 +15,9 @@ export function Header() {
           <Image
             src="/assets/images/portiontrack_logo_wordmark.png"
             alt="PortionTrack"
-            width={160}
-            height={149}
-            className="h-12 w-auto sm:h-14"
+            width={220}
+            height={205}
+            className="h-16 w-auto sm:h-[4.5rem]"
             priority
           />
         </Link>

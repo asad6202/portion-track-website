@@ -48,3 +48,16 @@ body {
 html {
   scroll-behavior: smooth;
 }
+
+/* Hide Netlify free-tier “Powered by Netlify” / HUD badge (bottom-right). */
+[data-netlify-deploy-id],
+#netlify-watermark,
+.netlify-footer,
+a[href*="netlify.com"][aria-label*="Netlify" i],
+iframe[src*="netlify"],
+div[id^="nf-"],
+body > a[href*="www.netlify.com"] {
+  display: none !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
+}
