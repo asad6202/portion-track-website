@@ -18,51 +18,66 @@ export const metadata: Metadata = {
 
 const principles = [
   {
-    title: "Privacy Matters",
-    description:
-      "User privacy is a core value. We collect only the information necessary to provide a great experience and respect our users' trust. No required accounts. No unnecessary personal information. Privacy is a feature—not an afterthought.",
-    icon: "🔒",
-    accent: "bg-brand-green-soft text-brand-green border-brand-green/20",
-    badge: "Privacy-First",
-  },
-  {
-    title: "Every Feature is Core",
-    description:
-      "Every feature is part of the core Portion Track experience. We will never build premium feature tiers or charge extra to unlock new functionality. Every feature provides meaningful value, strengthens the core experience, and helps users build healthier habits.",
-    icon: "⭐️",
-    accent: "bg-brand-blue-soft text-brand-blue border-brand-blue/20",
-    badge: "Transparent Pricing",
-  },
-  {
     title: "Portions, Not Calories",
     description:
-      "We believe balanced portions create healthier habits without the burden of calorie counting. Small, consistent changes create lasting success, and healthy eating should fit into everyday life—not just a diet.",
-    icon: "🥗",
+      "We believe balanced portions create healthier habits without the burden of calorie counting. Small, consistent changes create lasting success, and healthy eating should fit into everyday life, not just a diet.",
+    icon: "🍎",
     accent: "bg-brand-green-soft text-brand-green border-brand-green/20",
     badge: "Balanced Eating",
   },
   {
+    title: "Progress, Not Perfection",
+    description:
+      "We encourage better choices, not guilt or judgment. Every meal is an opportunity to move forward. PortionTrack supports real people with real schedules, real families and real meals.",
+    icon: "🍎",
+    accent: "bg-brand-blue-soft text-brand-blue border-brand-blue/20",
+    badge: "Sustainable Habit",
+  },
+  {
     title: "Simplicity First",
     description:
-      "Healthy eating should be easy to understand, simple to follow, and enjoyable. Every feature should reduce friction, minimize unnecessary steps, and make the experience easier—not more complicated.",
-    icon: "⚡️",
-    accent: "bg-brand-blue-soft text-brand-blue border-brand-blue/20",
+      "Healthy eating should be easy to understand, simple to follow and enjoyable. Every feature and every page should reduce friction, minimize unnecessary steps and make the experience easier, not more complicated.",
+    icon: "🍎",
+    accent: "bg-brand-green-soft text-brand-green border-brand-green/20",
     badge: "Zero Friction",
   },
   {
-    title: "Progress, Not Perfection",
+    title: "Paper, App or Both",
     description:
-      "We encourage better choices—not guilt or judgment. Every meal is an opportunity to move forward. Portion Track supports real people with real schedules, real families, and real meals.",
-    icon: "🌱",
+      "Healthy habits shouldn’t depend on a device. The PortionTrack app and journals use the same simple method, so people can choose what fits their life, or use both.",
+    icon: "🍎",
+    accent: "bg-brand-blue-soft text-brand-blue border-brand-blue/20",
+    badge: "App + Journals",
+  },
+  {
+    title: "Privacy Matters",
+    description:
+      "Privacy is a core value. The app has no required accounts, keeps food logs on the user’s device, and collects only what is needed to provide a great experience. No ads, no tracking, and no selling personal data. Privacy is a feature, not an afterthought.",
+    icon: "🍎",
     accent: "bg-brand-green-soft text-brand-green border-brand-green/20",
-    badge: "Sustainable Habit",
+    badge: "Privacy-First",
+  },
+  {
+    title: "Fair and Transparent",
+    description:
+      "One app subscription unlocks every available feature: no premium tiers, add-ons or hidden paywalls. Every journal is complete on its own, with nothing to upsell. Every feature and page provides meaningful value and helps people build healthier habits.",
+    icon: "🍎",
+    accent: "bg-brand-blue-soft text-brand-blue border-brand-blue/20",
+    badge: "Transparent Pricing",
+  },
+  {
+    title: "Coach-Created, Provider-Friendly",
+    description:
+      "PortionTrack is created by a Certified Integrative Nutrition Health Coach. It supports, and never replaces, the guidance of a person’s own healthcare provider, including for people taking GLP-1 medications.",
+    icon: "🍎",
+    accent: "bg-brand-green-soft text-brand-green border-brand-green/20",
+    badge: "Coach-Created",
   },
 ];
 
 export default function OurMissionPage() {
   return (
     <>
-
       <main className="overflow-hidden">
         {/* Hero Section */}
         <section className="relative bg-gradient-to-b from-brand-green-soft/60 via-background to-background py-16 sm:py-24">
@@ -73,16 +88,17 @@ export default function OurMissionPage() {
             </span>
 
             <h1 className="mt-6 text-3xl font-extrabold tracking-tight text-foreground sm:text-5xl lg:text-6xl">
-              Building Healthy Eating Habits{" "}
+              Helping people build healthier habits,{" "}
               <span className="bg-gradient-to-r from-brand-green to-brand-blue bg-clip-text text-transparent">
-                One Portion at a Time
+                one portion at a time
               </span>
             </h1>
 
             <p className="mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-muted sm:text-xl">
-              Portion Track helps people build healthier eating habits through
-              balanced portions instead of calorie counting. We believe healthy
-              eating should be simple, realistic, sustainable, and enjoyable.
+              Through a simple app and 90-day journals created by a Certified
+              Integrative Nutrition Health Coach, PortionTrack helps people build
+              balanced eating habits without counting calories, whatever their
+              goal.
             </p>
 
             <div className="mt-8 flex justify-center">
@@ -104,12 +120,15 @@ export default function OurMissionPage() {
                 Our Mission
               </h2>
               <p className="mt-3 text-lg font-medium text-brand-green">
-                Help people build healthier habits, one portion at a time.
+                Helping people build healthier habits, one portion at a time.
               </p>
               <p className="mt-4 leading-relaxed text-muted">
-                Portion Track helps people build healthier eating habits through
-                balanced portions instead of calorie counting. We believe healthy
-                eating should be simple, realistic, sustainable, and enjoyable.
+                Through a simple app and 90-day journals created by a Certified
+                Integrative Nutrition Health Coach, PortionTrack helps people
+                build balanced eating habits without counting calories, whatever
+                their goal. We believe healthy eating should be simple,
+                realistic, sustainable and enjoyable, and that small daily habits
+                support health and longevity.
               </p>
             </div>
 
@@ -123,12 +142,13 @@ export default function OurMissionPage() {
                 Our Vision
               </h2>
               <p className="mt-3 text-lg font-medium text-brand-blue">
-                Empower lifelong healthy habits without calorie counting guilt.
+                Lifelong healthy habits, without diet complexity or guilt.
               </p>
               <p className="mt-4 leading-relaxed text-muted">
-                To empower people around the world to build lifelong healthy eating
-                habits without the complexity, guilt, or restrictions of traditional
-                diets. We believe everyone deserves access to simple, effective
+                To empower people around the world to build lifelong healthy
+                eating habits without the complexity, guilt or restrictions of
+                traditional diets, in the format and language that works for
+                them. We believe everyone deserves access to simple, effective
                 nutrition tools at a fair and transparent price.
               </p>
             </div>
@@ -146,21 +166,20 @@ export default function OurMissionPage() {
                 Our Core Principles
               </h2>
               <p className="mt-4 text-lg leading-relaxed text-muted">
-                The values that guide everything we design and build at Portion Track.
+                The values that guide everything we design and build at Portion
+                Track.
               </p>
             </div>
 
             <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-              {principles.map((p, idx) => (
+              {principles.map((p) => (
                 <article
                   key={p.title}
-                  className={`group relative flex flex-col justify-between rounded-2xl border bg-card p-7 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-md ${
-                    idx === 0 || idx === 1 ? "lg:col-span-1" : ""
-                  }`}
+                  className="group relative flex flex-col justify-between rounded-2xl border bg-card p-7 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-md"
                 >
                   <div>
                     <div className="flex items-center justify-between">
-                      <span className="flex h-12 w-12 items-center justify-center rounded-xl text-2xl bg-background shadow-xs border border-border">
+                      <span className="flex h-12 w-12 items-center justify-center rounded-xl border border-border bg-background text-2xl shadow-xs">
                         {p.icon}
                       </span>
                       <span
@@ -191,8 +210,8 @@ export default function OurMissionPage() {
                 Start Building Healthy Eating Habits Today
               </h3>
               <p className="mt-4 text-base leading-relaxed text-white/90 sm:text-lg">
-                Start building healthy eating habits today — with balanced portions,
-                GLP-1 Support, and no calorie counting.
+                Start building healthy eating habits today — with balanced
+                portions, GLP-1 Support, and no calorie counting.
               </p>
               <div className="mt-8 flex justify-center">
                 <StoreBadges />
@@ -210,7 +229,6 @@ export default function OurMissionPage() {
           </div>
         </section>
       </main>
-    
     </>
   );
 }

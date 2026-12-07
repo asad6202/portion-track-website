@@ -21,7 +21,7 @@ const SPANISH_COVERS = [
   {
     title: "PortionTrack Diario",
     cover: "/assets/images/journals/portiontrack-diario-es-cover.png",
-    amazonUrl: "https://www.amazon.com/dp/B0HRQX6MWS",
+    amazonUrl: "https://www.amazon.com/dp/B0HSW2Z3VV",
   },
   {
     title: "PortionTrack Diario: Edición GLP-1",
