@@ -49,6 +49,14 @@ html {
   scroll-behavior: smooth;
 }
 
+lulu-buy-button:not(:defined) {
+  display: none;
+}
+
+.lulu-buy-wrap:has(lulu-buy-button:defined) .lulu-buy-fallback {
+  display: none;
+}
+
 /* Hide Netlify free-tier “Powered by Netlify” / HUD badge (bottom-right). */
 [data-netlify-deploy-id],
 #netlify-watermark,

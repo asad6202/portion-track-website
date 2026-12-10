@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { LuluBuyButton } from "@/components/LuluBuyButton";
 
 const ENGLISH_JOURNALS = [
   {
@@ -7,6 +8,10 @@ const ENGLISH_JOURNALS = [
       "A 90-day coach-guided journal for balanced eating without counting calories.",
     cover: "/assets/images/journals/portiontrack-journal-cover.png",
     amazonUrl: "https://www.amazon.com/dp/B0HS49Y58Y",
+    luluBuyButtonId: "92c96932-50f0-400c-8e0a-a2b88ff2b761",
+    luluCheckoutUrl:
+      "https://svc.lulu.com/?items=92c96932-50f0-400c-8e0a-a2b88ff2b761",
+    spiralPrice: "$24.99",
   },
   {
     title: "PortionTrack Journal: GLP-1 Edition",
@@ -14,6 +19,10 @@ const ENGLISH_JOURNALS = [
       "A 90-day coach-guided journal for balanced eating on a GLP-1 medication.",
     cover: "/assets/images/journals/portiontrack-glp1-edition-cover.png",
     amazonUrl: "https://www.amazon.com/dp/B0HRQL1KX4",
+    luluBuyButtonId: "490ebc11-b69a-4c4d-b332-4bc4143e61fe",
+    luluCheckoutUrl:
+      "https://svc.lulu.com/?items=490ebc11-b69a-4c4d-b332-4bc4143e61fe",
+    spiralPrice: "$26.99",
   },
 ] as const;
 
@@ -65,14 +74,21 @@ export function JournalsSection() {
               <p className="mt-3 flex-1 text-sm leading-relaxed text-muted">
                 {journal.description}
               </p>
-              <a
-                href={journal.amazonUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="mt-6 inline-flex items-center justify-center rounded-full bg-brand-green px-6 py-3 text-sm font-semibold text-white transition-opacity hover:opacity-90"
-              >
-                Get it on Amazon
-              </a>
+              <div className="mt-6 flex w-full max-w-[16rem] flex-col items-stretch gap-4">
+                <a
+                  href={journal.amazonUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center justify-center rounded-full bg-brand-green px-6 py-3 text-sm font-semibold text-white transition-opacity hover:opacity-90"
+                >
+                  Get it on Amazon
+                </a>
+                <LuluBuyButton
+                  buyButtonId={journal.luluBuyButtonId}
+                  price={journal.spiralPrice}
+                  checkoutUrl={journal.luluCheckoutUrl}
+                />
+              </div>
             </article>
           ))}
         </div>
