@@ -23,7 +23,7 @@ export function LuluBuyButton({
       <div className="lulu-buy-wrap flex min-h-[44px] w-full flex-col items-center justify-center">
         <lulu-buy-button
           buy-button-id={buyButtonId}
-          variant="button-only"
+          variant="product-showcase"
         />
         <a
           href={checkoutUrl}
