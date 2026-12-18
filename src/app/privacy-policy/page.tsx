@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 const sections = [
   {
     title: "Data Collection",
-    body: "Portion Track does not require users to create an account or provide a name, email address, or other account information. Food logs, preferences, goals, weight history, and other tracking information are stored locally on your device.\n\nWhen you choose to use the meal photo scanning feature, the selected photo and your selected language are temporarily transmitted for analysis so Portion Track can identify foods and estimate portions. Portion Track does not associate meal photos with your name, email address, account, user ID, or device identifier.\n\nStandard infrastructure providers may process limited technical information, such as IP addresses, timestamps, and request metadata, as part of operating and securing their services.",
+    body: "Portion Track does not require users to create an account or provide a name, email address, or other account information. Food logs, preferences, goals, weight history, medication log entries, side-effect checklists, appetite check-ins, and other tracking information are stored locally on your device.\n\nIf you turn on GLP-1 Support, optional medication names, dose dates, dose notes, side-effect checklists, and appetite check-ins stay on your device, the same way as your food logs. Portion Track does not upload this information. A provider summary is created on your phone and leaves the device only if you choose to share or print it.\n\nWhen you choose to use the meal photo scanning feature, the selected photo and your selected language are temporarily transmitted for analysis so Portion Track can identify foods and estimate portions. Portion Track does not associate meal photos with your name, email address, account, user ID, or device identifier.\n\nStandard infrastructure providers may process limited technical information, such as IP addresses, timestamps, and request metadata, as part of operating and securing their services.",
   },
   {
     title: "Meal Photo Analysis",
@@ -34,7 +34,7 @@ const sections = [
   },
   {
     title: "User Control and Data Deletion",
-    body: "Food logs, preferences, goals, weight history, and other tracking information stored by Portion Track remain locally on your device. Deleting the app removes this locally stored app data from that device, and Portion Track cannot recover it.\n\nMeal photo scanning is optional. Portion Track does not maintain a library or history of meal photos submitted for analysis.",
+    body: "Food logs, preferences, goals, weight history, medication log entries, side-effect checklists, appetite check-ins, and other tracking information stored by Portion Track remain locally on your device. Deleting the app removes this locally stored app data from that device, and Portion Track cannot recover it.\n\nA GLP-1 provider summary is created on your device. It is not sent to Portion Track. It leaves your phone only if you choose to share or print it.\n\nMeal photo scanning is optional. Portion Track does not maintain a library or history of meal photos submitted for analysis.",
   },
   {
     title: "Children's Privacy",
@@ -58,7 +58,7 @@ export default function PrivacyPolicyPage() {
           Privacy Policy
         </h1>
         <p className="mt-2 text-lg text-muted">Portion Track</p>
-        <p className="mt-1 text-sm text-muted">Last updated: November 19, 2026</p>
+        <p className="mt-1 text-sm text-muted">Last updated: December 17, 2026</p>
 
         <div className="mt-10 space-y-10">
           {sections.map((section) => (

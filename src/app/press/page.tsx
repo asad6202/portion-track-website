@@ -239,15 +239,26 @@ export default function PressPage() {
               .
             </p>
 
-            <h4 className="text-lg font-bold text-foreground">
-              About Amy Rose Novoa
-            </h4>
-            <p>
-              Amy Rose Novoa, MBA, is a Certified Integrative Nutrition Health
-              Coach and the founder of PortionTrack. She has helped clients with
-              a wide range of health goals improve their health through a
-              balanced approach to nutrition and lifestyle.
-            </p>
+            <div className="flex flex-col gap-6 sm:flex-row sm:items-start">
+              <Image
+                src="/assets/press/amy-rose-novoa.jpg"
+                alt="Amy Rose Novoa"
+                width={448}
+                height={560}
+                className="h-36 w-36 shrink-0 rounded-2xl object-cover object-[center_20%] shadow-sm sm:h-40 sm:w-40"
+              />
+              <div>
+                <h4 className="text-lg font-bold text-foreground">
+                  About Amy Rose Novoa
+                </h4>
+                <p className="mt-3">
+                  Amy Rose Novoa, MBA, is a Certified Integrative Nutrition Health
+                  Coach and the founder of PortionTrack. She has helped clients with
+                  a wide range of health goals improve their health through a
+                  balanced approach to nutrition and lifestyle.
+                </p>
+              </div>
+            </div>
 
             <h4 className="text-lg font-bold text-foreground">Media contact</h4>
             <p>

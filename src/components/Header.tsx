@@ -1,17 +1,20 @@
 import Image from "next/image";
 import Link from "next/link";
+import { MobileMenu } from "@/components/MobileMenu";
 
 const navLinks = [
   { href: "/", label: "Home" },
+  { href: "/journals", label: "Journals" },
+  { href: "/press", label: "Press" },
   { href: "/our-mission", label: "Our Mission" },
   { href: "/corporate-wellness", label: "Corporate Wellness" },
-];
+] as const;
 
 export function Header() {
   return (
     <header className="sticky top-0 z-50 border-b border-border bg-card/90 backdrop-blur-md">
-      <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3 sm:px-6 sm:py-4">
-        <Link href="/" className="flex items-center shrink-0">
+      <div className="relative mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3 sm:px-6 sm:py-4">
+        <Link href="/" className="flex shrink-0 items-center">
           <Image
             src="/assets/images/portiontrack_logo_wordmark.png"
             alt="PortionTrack"
@@ -22,7 +25,7 @@ export function Header() {
           />
         </Link>
 
-        <nav className="flex items-center gap-1 sm:gap-2">
+        <nav className="hidden items-center gap-1 lg:flex" aria-label="Main">
           {navLinks.map((link) => (
             <Link
               key={link.href}
@@ -33,6 +36,8 @@ export function Header() {
             </Link>
           ))}
         </nav>
+
+        <MobileMenu links={navLinks} />
       </div>
     </header>
   );

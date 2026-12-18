@@ -1,6 +1,9 @@
 import Image from "next/image";
 import { LuluBuyButton } from "@/components/LuluBuyButton";
 
+const AMAZON_BUTTON =
+  "inline-flex items-center justify-center rounded-full bg-brand-green px-6 py-3 text-sm font-semibold text-white transition-opacity hover:opacity-90";
+
 const ENGLISH_JOURNALS = [
   {
     title: "PortionTrack Journal",
@@ -8,7 +11,6 @@ const ENGLISH_JOURNALS = [
       "A 90-day coach-guided journal for balanced eating without counting calories.",
     cover: "/assets/images/journals/portiontrack-journal-cover.png",
     amazonUrl: "https://www.amazon.com/dp/B0HS49Y58Y",
-    luluBuyButtonId: "92c96932-50f0-400c-8e0a-a2b88ff2b761",
     luluCheckoutUrl:
       "https://svc.lulu.com/?items=92c96932-50f0-400c-8e0a-a2b88ff2b761",
     spiralPrice: "$24.99",
@@ -19,7 +21,6 @@ const ENGLISH_JOURNALS = [
       "A 90-day coach-guided journal for balanced eating on a GLP-1 medication.",
     cover: "/assets/images/journals/portiontrack-glp1-edition-cover.png",
     amazonUrl: "https://www.amazon.com/dp/B0HRQL1KX4",
-    luluBuyButtonId: "490ebc11-b69a-4c4d-b332-4bc4143e61fe",
     luluCheckoutUrl:
       "https://svc.lulu.com/?items=490ebc11-b69a-4c4d-b332-4bc4143e61fe",
     spiralPrice: "$26.99",
@@ -39,7 +40,13 @@ const SPANISH_COVERS = [
   },
 ] as const;
 
-export function JournalsSection() {
+type JournalsSectionProps = {
+  asPage?: boolean;
+};
+
+export function JournalsSection({ asPage = false }: JournalsSectionProps) {
+  const Heading = asPage ? "h1" : "h2";
+
   return (
     <section
       id="journals"
@@ -47,9 +54,9 @@ export function JournalsSection() {
     >
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
         <div className="mx-auto max-w-2xl text-center">
-          <h2 className="text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
+          <Heading className="text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
             The PortionTrack Journals
-          </h2>
+          </Heading>
           <p className="mt-4 text-lg leading-relaxed text-muted">
             Prefer pen and paper? Use the journals on their own or with the app.
           </p>
@@ -74,17 +81,16 @@ export function JournalsSection() {
               <p className="mt-3 flex-1 text-sm leading-relaxed text-muted">
                 {journal.description}
               </p>
-              <div className="mt-6 flex w-full max-w-[16rem] flex-col items-stretch gap-4">
+              <div className="mt-6 flex w-full max-w-[18rem] flex-col items-stretch gap-3">
                 <a
                   href={journal.amazonUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center rounded-full bg-brand-green px-6 py-3 text-sm font-semibold text-white transition-opacity hover:opacity-90"
+                  className={AMAZON_BUTTON}
                 >
                   Get it on Amazon
                 </a>
                 <LuluBuyButton
-                  buyButtonId={journal.luluBuyButtonId}
                   price={journal.spiralPrice}
                   checkoutUrl={journal.luluCheckoutUrl}
                 />
@@ -97,26 +103,31 @@ export function JournalsSection() {
           <p className="text-center text-base font-semibold text-foreground">
             Also available in Spanish
           </p>
-          <div className="mt-8 flex flex-wrap items-end justify-center gap-8 sm:gap-12">
+          <div className="mx-auto mt-8 grid max-w-xl gap-8 sm:grid-cols-2">
             {SPANISH_COVERS.map((cover) => (
-              <a
+              <article
                 key={cover.title}
-                href={cover.amazonUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="group flex w-[140px] flex-col items-center sm:w-[160px]"
+                className="flex flex-col items-center text-center"
               >
                 <Image
                   src={cover.cover}
                   alt={`${cover.title} cover`}
                   width={160}
                   height={240}
-                  className="h-auto w-full rounded-md shadow-md transition-transform group-hover:scale-[1.02]"
+                  className="h-auto w-full max-w-[160px] rounded-md shadow-md"
                 />
-                <span className="mt-3 text-center text-xs font-medium text-muted group-hover:text-brand-green">
+                <h3 className="mt-3 text-sm font-medium text-foreground">
                   {cover.title}
-                </span>
-              </a>
+                </h3>
+                <a
+                  href={cover.amazonUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className={`${AMAZON_BUTTON} mt-4 w-full max-w-[16rem]`}
+                >
+                  Get it on Amazon
+                </a>
+              </article>
             ))}
           </div>
         </div>

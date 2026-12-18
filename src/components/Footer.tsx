@@ -15,9 +15,25 @@ export function Footer() {
 
           <div>
             <p className="text-sm font-semibold uppercase tracking-wide text-foreground">
-              Legal
+              Explore
             </p>
             <ul className="mt-4 space-y-2 text-sm">
+              <li>
+                <Link
+                  href="/journals"
+                  className="text-muted transition-colors hover:text-brand-green"
+                >
+                  Journals
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/press"
+                  className="text-muted transition-colors hover:text-brand-green"
+                >
+                  Press
+                </Link>
+              </li>
               <li>
                 <Link
                   href="/privacy-policy"
