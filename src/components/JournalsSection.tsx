@@ -10,7 +10,7 @@ const ENGLISH_JOURNALS = [
     description:
       "A 90-day coach-guided journal for balanced eating without counting calories.",
     cover: "/assets/images/journals/portiontrack-journal-cover.png",
-    amazonUrl: "https://www.amazon.com/dp/B0HS49Y58Y",
+    amazonUrl: "https://www.amazon.com/dp/B0HS47RQ7W",
     luluCheckoutUrl:
       "https://svc.lulu.com/?items=92c96932-50f0-400c-8e0a-a2b88ff2b761",
     spiralPrice: "$24.99",
